@@ -79,7 +79,7 @@ export default function Page() {
               className="font-cursive text-5xl md:text-7xl lg:text-8xl text-primary"
               style={{ animation: "title-reveal 1.5s ease-out 0.3s both" }}
             >
-              Sealed With A Kiss
+              From My Heart to Yours
             </h1>
 
             {/* Subtitle */}
@@ -110,7 +110,7 @@ export default function Page() {
                 animation: "fade-in-up 1s ease-out 2s both, pulse-glow 2.5s ease-in-out 3s infinite",
               }}
             >
-              Open Your Heart
+              Open My Heart
             </button>
           </div>
         )}

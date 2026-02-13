@@ -7,26 +7,33 @@ export function LoveLetter() {
   const [lineIndex, setLineIndex] = useState(0)
 
   const letterLines = [
-    "My Dearest Valentine,",
-    "",
-    "From the moment I met you, my heart knew",
-    "something beautiful had begun.",
-    "",
-    "Your smile lights up my darkest days,",
-    "your laughter is my favorite melody,",
-    "and your presence makes every moment",
-    "feel like a dream come true.",
-    "",
-    "I don't need a special day to tell you",
-    "how much you mean to me, but today",
-    "I want the whole world to know...",
-    "",
-    "You are my forever Valentine.",
-    "",
-    "With all my love,",
-    "Your Secret Admirer",
-  ]
-
+  "Heyy, Clouwy!",
+  "",
+  "First of all, I just want to be honest with you.",
+  "I really enjoy talking to you",
+  "and being around you since the day we met.",
+  "",
+  "Honestly, I was too scared to tell you this from the start.",
+  "But today, I want to take the courage",
+  "to finally say this to you.",
+  "",
+  "I dont know you a lot pa, but I know already every small detailed about you!",
+  "but I truly love the idea of knowing you more.",
+  "That’s why I’m really glad that I met you.",
+  "",
+  "And now… tomorrow is Valentine’s Day.",
+  "",
+  "Just a day to celebrate us",
+  "and enjoy each other’s company.",
+  "",
+  "It would honestly mean so much to me",
+  "to spend that day with you.",
+  "",
+  "And I really appreciate you say yes to me. 💕",
+  "",
+  "With sincerity,",
+  "Your Secret Admirer",
+]
   useEffect(() => {
     setVisible(true)
     const interval = setInterval(() => {
